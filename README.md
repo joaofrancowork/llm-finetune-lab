@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/joaofrancowork/llm-finetune-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/joaofrancowork/llm-finetune-lab/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-black)
-![Coverage](https://img.shields.io/badge/coverage-96%25-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
+
+> **Origin.** Started from a question at [ELEVA](https://www.eleva-ai.pt): could a small open model route incoming customer messages by intent, and would it beat a classical classifier?
+> Built in November 2026 with Claude Code as a pair programmer: I set the problem, design and evaluation, reviewed the code and ran every experiment on my own machine. Open [issues](https://github.com/joaofrancowork/llm-finetune-lab/issues) list what comes next.
 
 **Does fine-tuning a small open LLM pay off, and against what?** LoRA supervised fine-tuning of
 **Qwen2.5-0.5B-Instruct** for intent classification on **banking77** (77 intents, real
